@@ -4,21 +4,21 @@
    "content":{
       "metaDataVersion":"1.3.0",
       "name":"com.microchip.mplabx.project.mchv230vac1.5kw-33ak128mc106-an908-acim-foc-qei",
-      "version":"x.x.x",
-      "displayName":"xxxxxxxxxxxxxxx",
+      "version":"1.0.0",
+      "displayName":"Sensored FOC for ACIM with Incremental Encoder : MCHV-230VAC-1.5kW and dsPIC33AK128MC106 MC DIM",
       "projectName":"mchv230vac1.5kw-33ak128mc106-an908-acim-foc-qei",
-      "shortDescription":"xxxxxxxxxxxxxxx",
+      "shortDescription":"Sensored Field-Oriented Control of ACIM with Incremental Encoder using Quadrature Encoder Interface (QEI) module, with support for field weakening, sensorless operation using Back EMF-based PLL estimator and V/f control",
       "ide":{
          "name":"MPLABX",
-         "semverRange":">=5.40.0"
+         "semverRange":">=6.25"
       },
       "compiler":{
-         "name":"XC16",
-         "semverRange":"^1.50.0"
+         "name":"XC-DSC",
+         "semverRange":">=3.30"
       },
       "dfp":{
-         "name":"xxxxxxxxxxxxxxx",
-         "semverRange":">=x.x.x"
+         "name":"dsPIC33AK-MC_DFP",
+         "semverRange":"=1.2.125"
       },
 	  "configurator": {
          "name": "MCC",
@@ -30,13 +30,24 @@
          "content":{
             "metaDataVersion":"1.0.0",
             "category":"com.microchip.device",
-            "name":"xxxxxxxxxxxxxxx",
+            "name":"dsPIC33AK128MC106",
             "versionRange":"*"
          }
       },
       "keywords":[
-         "GPIO",
-         "UART"
+         "ADC",
+         "PWM",
+         "OPAMP",
+         "CMP",
+         "DAC",
+         "QEI",
+         "Motor Control Algorithm",
+	 "Quadrature Encoder",
+         "ACIM",
+	      "V/F Control",
+         "FOC",
+         "Field Weakening",
+         "dsPIC"
       ]
    }
 }
