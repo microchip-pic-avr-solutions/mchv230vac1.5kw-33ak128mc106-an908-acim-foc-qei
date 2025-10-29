@@ -76,7 +76,7 @@ Refer ["Motor Control High Voltage 230VAC-1.5kW Development Board User's Guide"]
      <p align="left" >
       <img  src="images/motorconnection.JPG" width="600"/></p>
 
-5. Interface the Encoder ([H9 Series Incremental Magnetic Encoder](https://www.phoenixamerica.com/media/wysiwyg/pdf/Data_Sheet/H9-Data-Sheet-180523.pdf)  (H9-0512-0500-05-A-Y-A-F-A-X)) mounted on the motor to connector J7 - **ENCODER** provided on the Development Board as mentioned in the below table.
+5. Interface the Encoder - [H9 Series Incremental Magnetic Encoder](https://www.phoenixamerica.com/media/wysiwyg/pdf/Data_Sheet/H9-Data-Sheet-180523.pdf)   (H9-0512-0500-05-A-Y-A-F-A-X) mounted on the motor to connector J7 - **ENCODER** provided on the Development Board as mentioned in the below table.
 
     |Development Board|Encoder wire color| Encoder signal|
     |:---:|:-------------:|:-------------:|
@@ -84,7 +84,7 @@ Refer ["Motor Control High Voltage 230VAC-1.5kW Development Board User's Guide"]
     |DGND| Black| Gnd |
     |QA	| Yellow	|Ch A|
     |QB	| Blue |	Ch B |
-    
+
      <p align="left" >
       <img  src="images/encoder_connection.jpg" width="170"/></p>
 
