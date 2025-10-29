@@ -66,26 +66,29 @@ Refer ["Motor Control High Voltage 230VAC-1.5kW Development Board User's Guide"]
 
 
 4. Connect the 3-phase wires from the motor to **A**, **B**, and **C** of the connector J13 - **MOTOR** on the development board, ensuring the connections are made in the correct sequence to achieve clockwise rotation of the motor.
-    | Development Board||Leeson Motor (Nameplate) |
-    | :--------:| :-----------:|:--:|
-    | A   |  | L1 |
-    | B   |  | L3 |
-    | C   |  | L2 |
+    
+    | Development Board|Leeson Motor (Nameplate) |
+    |:-----------:|:------------:|
+    | A | L1 |
+    | B | L3 |
+    | C | L2 |
 
      <p align="left" >
       <img  src="images/motorconnection.JPG" width="600"/></p>
 
-5. Interface the Encoder ([H9 Series Incremental Magnetic Encoder](https://www.phoenixamerica.com/media/wysiwyg/pdf/Data_Sheet/H9-Data-Sheet-180523.pdf)  (H9-0512-0500-05-A-Y-A-F-A-X)) mounted on the motor to connector J7 - **ENCODER** provided on the Development Board as mentioned in the below table.
+5. Interface the Encoder - [H9 Series Incremental Magnetic Encoder](https://www.phoenixamerica.com/media/wysiwyg/pdf/Data_Sheet/H9-Data-Sheet-180523.pdf)   (H9-0512-0500-05-A-Y-A-F-A-X) mounted on the motor to connector J7 - **ENCODER** provided on the Development Board as mentioned in the below table.
+
     |Development Board|Encoder wire color| Encoder signal|
-    |:---:|:----------------------:|:----------------------:|
+    |:----:|:-------------:|:-------------:|
     |+5V|	Red|	Vcc|
     |DGND| Black| Gnd |
     |QA	| Yellow	|Ch A|
     |QB	| Blue |	Ch B |
-     <p align="left" >
-      <img  src="images/encoder_connection.JPG" width="170"/></p>
 
-5. Power the development board from a controlled AC source by applying voltage of 220V<sub>ac rms</sub> through IEC connector **connector J1** provided on the PFC board.
+     <p align="left" >
+      <img  src="images/encoder_connection.jpg" width="170"/></p>
+
+6. Power the development board from a controlled AC source by applying voltage of 220V<sub>ac rms</sub> through IEC connector **connector J1** provided on the PFC board.
 
      <p align="left" >
       <img  src="images/mchvPower.JPG" width="600"/></p>
@@ -93,14 +96,14 @@ Refer ["Motor Control High Voltage 230VAC-1.5kW Development Board User's Guide"]
      > **Note:** </br>
      >The Development Board is designed to operate in the 90 to 230V<sub>ac rms</sub> voltage range with a maximum input current of 10A<sub>rms</sub>. In the Input AC voltage range of 90 to 150V<sub>ac rms</sub>, the maximum input power to the Development Board must be derated (<1500W) to maintain the input current through the socket to less than or equal to 10A<sub>rms</sub>.
 
- 6. The development board has an isolated on-board programming tool called the Isolated PKoB4 Daughter Board. To use the isolated on-board programmer, connect a micro-USB cable between the Host PC and the connector J11(**PROGRAM**) on the development board.
+ 7. The development board has an isolated on-board programming tool called the Isolated PKoB4 Daughter Board. To use the isolated on-board programmer, connect a micro-USB cable between the Host PC and the connector J11(**PROGRAM**) on the development board.
       <p align="left">
      <img  src="images/mchvProgrammer.JPG" width="600"></p>
 
      > **Note:** </br>
      > Use only **shielded micro-USB** cables intended for data transfer.
 
- 7. To establish serial communication with the host PC, connect a micro-USB cable between the host PC and the connector J8(**USB-UART**) on the development board. This interface provides an isolated USB-UART communication.
+ 8. To establish serial communication with the host PC, connect a micro-USB cable between the host PC and the connector J8(**USB-UART**) on the development board. This interface provides an isolated USB-UART communication.
       <p align="left">
       <img  src="images/usbUart.JPG" width="600"/></p>
 
